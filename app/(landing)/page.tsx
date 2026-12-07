@@ -1,4 +1,4 @@
-import { ExperiencesSection, Footer, GallerySection, Hero, ReservationSection, SpotlightSection } from "@/components/landing";
+import { Events, ExperiencesSection, Footer, GallerySection, Hero, ReservationSection, SpotlightSection } from "@/components/landing";
 
 export default function Home() {
     return (
@@ -7,6 +7,7 @@ export default function Home() {
             <SpotlightSection />
             <ExperiencesSection />
             <GallerySection />
+            <Events />
             <ReservationSection />
             <Footer />
         </>

@@ -46,7 +46,6 @@
 //     </nav>
 //   );
 // };
-
 "use client";
 
 import React from 'react';
@@ -64,8 +63,8 @@ export const Navbar: React.FC = () => {
 
       <div className="max-w-7xl mx-auto w-full flex items-center md:pl-10 justify-between">
         {/* LOGO */}
-        <Link href="/" className="relative flex items-center gap-3 group">
-          <div className="relative w-12 h-12 md:w-16 md:h-16">
+        <Link href="/" className="relative flex items-center gap-3 group shrink-0">
+          <div className="relative w-12 h-12 md:w-16 md:h-16 shrink-0">
             <Image
               src="/logo.jpg"
               alt="El Sendero Café Logo"
@@ -74,22 +73,28 @@ export const Navbar: React.FC = () => {
               priority
             />
           </div>
-          <TextParis className="hidden sm:block font-bold text-white tracking-tight text-3xl">
-            El Sendero Café
-          </TextParis>
+          <Image
+            src="/logo-text.png"
+            alt="El Sendero Café"
+            width={173}
+            height={32}
+            priority
+            className="hidden sm:block shrink-0 h-8 w-auto object-contain"
+          />
         </Link>
+
         <div className='flex flex-row'>
           <div className='flex flex-col justify-evenly w-40'>
             <TextParis className="hidden sm:block font-medium text-white tracking-tight text-xl">
               about
             </TextParis>
             <Link href="/menu">
-            <TextParis className="hidden sm:block font-medium text-white tracking-tight text-xl">
-              menu
-            </TextParis>
+              <TextParis className="hidden sm:block font-medium text-white tracking-tight text-xl">
+                menu
+              </TextParis>
             </Link>
             <TextParis className="hidden sm:block font-medium text-white tracking-tight text-xl">
-              order online
+              events
             </TextParis>
           </div>
           <div className='flex flex-col justify-evenly w-70 border-l border-white'>

@@ -26,7 +26,7 @@ export const Hero = () => {
         {/* LOGO A LA IZQUIERDA - Convertido a blanco puro sin fondo */}
         <div className='flex-shrink-0'>
           <img 
-            src="/logo.jpg" 
+            src="/logo.png" 
             alt="Logo" 
             className='w-64 md:w-[450px] h-auto invert mix-blend-screen' 
           />

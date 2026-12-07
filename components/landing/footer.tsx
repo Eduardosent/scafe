@@ -1,11 +1,11 @@
 "use client";
 
 import React from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
 import { FaInstagram, FaTiktok, FaFacebookF } from 'react-icons/fa';
 import { FiMapPin, FiClock } from 'react-icons/fi';
-import { TextParis } from '../ui';
 
 export const Footer: React.FC = () => {
   const t = useTranslations('Landing.Footer');
@@ -18,9 +18,13 @@ export const Footer: React.FC = () => {
           
           {/* COLUMNA 1: BRAND & UBICACIÓN */}
           <div className="flex flex-col gap-4">
-            <TextParis as='h3' className="font-bold text-2xl tracking-tighter">
-              El Sendero Café
-            </TextParis>
+            <Image
+              src="/logo-text.png"
+              alt="El Sendero Café"
+              width={173}
+              height={32}
+              className="h-7 w-auto object-contain self-start"
+            />
             <div className="flex items-start gap-3 text-zinc-400 mt-2">
               <FiMapPin className="w-5 h-5 mt-1 flex-shrink-0 text-white" aria-hidden="true" />
               <p className="text-sm leading-relaxed">
@@ -58,7 +62,7 @@ export const Footer: React.FC = () => {
             </h4>
             <div className="flex gap-3 mt-2">
               <Link 
-                href="https://www.instagram.com/elsenderocafesv/" 
+                href="https://www.instagram.com/elsenderocafe" 
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 bg-white/5 rounded-full hover:bg-white hover:text-black transition-all duration-300 border border-white/10"
@@ -67,7 +71,7 @@ export const Footer: React.FC = () => {
                 <FaInstagram size={20} aria-hidden="true" />
               </Link>
               <Link 
-                href="https://www.tiktok.com/@elsenderocafesv" 
+                href="https://www.tiktok.com/@elsenderocafe" 
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 bg-white/5 rounded-full hover:bg-white hover:text-black transition-all duration-300 border border-white/10"
