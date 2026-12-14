@@ -66,7 +66,7 @@ export const Navbar: React.FC = () => {
         <Link href="/" className="relative flex items-center gap-3 group shrink-0">
           <div className="relative w-12 h-12 md:w-16 md:h-16 shrink-0">
             <Image
-              src="/logo.jpg"
+              src="/logo.png"
               alt="El Sendero Café Logo"
               fill
               className="object-contain invert brightness-200"
